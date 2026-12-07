@@ -17,7 +17,7 @@ This inventory is organized by how much a tool helps an AI agent act independent
 | **agent-browser** | Browser automation CLI/MCP using Chrome DevTools Protocol; can attach to an existing Chrome session and return compact accessibility snapshots. | Local CLI 0.41.2 and config directory present; included in OpenCode MCP configuration. |
 | **browser-agent-mcp** — `vernikr-personal/browser-agent-mcp` | MCP adapter that exposes browser-agent capabilities to agents. | Source repository exists; runtime status not independently verified in this audit. |
 | **TinyFish MCP** | Cloud web search, page extraction, browser automation, and monitoring. TinyResearch adds multi-step Deep Research reports with claim-level citations; TinySet builds structured datasets from public web pages. | Configured in Cursor; Search and Fetch are free (30 requests/min and 500/hour; 150 URLs/min and 1,000/day). TinyResearch is available through MCP/API/CLI/SDK; Deep reports cost $2 and Max $3 per completed report. New accounts receive $8 in starter wallet credit; existing-account balance depends on the account. Public web only. |
-| **Figma MCP integrations** | Give agents access to Figma context. | Framelink configured in Cursor; Figma Remote configured in VS Code; Claude Code integration found but requires authorization. |
+| **Figma MCP integrations** | Give agents access to Figma context and, through the remote server's Beta write-to-canvas capability, create or edit design content on the canvas. | Framelink configured in Cursor; Figma Remote configured in VS Code. Write-to-canvas is in Beta and currently available without a separate usage charge; Figma says usage-based pricing may apply later. Availability can depend on rollout and plan. Claude Code integration found but requires authorization. |
 | **Codex Node REPL** | Persistent Node execution environment for tool-assisted coding and analysis. | Enabled in Codex. |
 | **Codex Computer Use** | Computer interaction capability in Codex. | Present in configuration, disabled. |
 
@@ -175,7 +175,7 @@ The projects below are included as source references and are not automatically c
 - **Confirmed active locally:** Desktop Commander.
 - **Parallel MCP 2.0:** OpenCode global configuration added; OAuth/connection still needs confirmation in the app. Freebuff project configuration is in `.agents/mcp.json` and requires the first-load trust approval. OmniRush configuration is present but its current policy blocks remote MCP servers, so Parallel cannot run there.
 - **Python typing:** `ty` installed globally through uv.
-- **Configured in IDEs:** TinyFish and Framelink Figma in Cursor; Figma Remote in VS Code; Parallel MCP 2.0 in OpenCode and this Freebuff project.
+- **Configured in IDEs:** TinyFish and Framelink Figma in Cursor; Figma Remote in VS Code (including Beta write-to-canvas where enabled); Parallel MCP 2.0 in OpenCode and this Freebuff project.
 - **Requires authorization:** Figma integration in Claude Code.
 - **Enabled:** Codex Node REPL.
 - **Disabled:** Codex Computer Use.
